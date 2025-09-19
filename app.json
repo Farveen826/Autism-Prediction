@@ -1,0 +1,24 @@
+{
+  "name": "Autism Prediction ML System",
+  "description": "AI-powered autism screening and risk assessment tool using machine learning",
+  "image": "heroku/python",
+  "repository": "https://github.com/your-username/autism-prediction",
+  "keywords": ["python", "flask", "machine-learning", "healthcare", "autism", "screening"],
+  "env": {
+    "FLASK_ENV": {
+      "description": "Flask environment",
+      "value": "production"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ]
+}
